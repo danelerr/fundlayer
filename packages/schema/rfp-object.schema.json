@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openrfphub.org/schema/rfp-object.schema.json",
+  "title": "RFPObject",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "status",
+    "funder",
+    "applicationUrl",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "canonicalUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "title": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "open",
+        "closed",
+        "archived"
+      ]
+    },
+    "funder": {
+      "type": "string"
+    },
+    "sourceProgram": {
+      "type": "string"
+    },
+    "ecosystem": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "eligibility": {
+      "type": "string"
+    },
+    "applicationUrl": {
+      "type": "string",
+      "format": "uri"
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "rewardType": {
+      "type": "string"
+    },
+    "amountRange": {
+      "type": "object",
+      "properties": {
+        "currency": {
+          "type": "string"
+        },
+        "min": {
+          "type": "number"
+        },
+        "max": {
+          "type": "number"
+        }
+      },
+      "required": [
+        "currency"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "verificationStatus": {
+      "type": "string",
+      "enum": [
+        "unverified",
+        "verified_source",
+        "verified_publisher"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "submittedAt"
+      ],
+      "properties": {
+        "submittedBy": {
+          "type": "string"
+        },
+        "publishedBy": {
+          "type": "string"
+        },
+        "submittedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "verifiedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

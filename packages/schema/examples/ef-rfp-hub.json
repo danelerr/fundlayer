@@ -1,0 +1,25 @@
+{
+  "id": "ef-rfp-hub-2026",
+  "canonicalUrl": "https://esp.ethereum.foundation/applicants/rfp/rfp_hub",
+  "title": "RFP Hub: Standard RFP Object and Public Aggregation API",
+  "summary": "Build an open, neutral aggregation layer that collects funding opportunities across ecosystems and makes them accessible through a standard format, a public API, documented data exports, and a transparent governance model.",
+  "status": "open",
+  "funder": "Ethereum Foundation",
+  "sourceProgram": "ESP - Ecosystem Support Program",
+  "ecosystem": "ethereum",
+  "category": "ecosystem-development",
+  "eligibility": "Open to individuals and teams with relevant experience in web3 public goods, grants, or ecosystem tooling.",
+  "applicationUrl": "https://esp.ethereum.foundation/applicants/rfp/rfp_hub/apply",
+  "deadline": "2026-04-23T23:59:59Z",
+  "rewardType": "grant",
+  "amountRange": {
+    "currency": "USD"
+  },
+  "tags": ["public-goods", "infrastructure", "data-standards", "governance", "grants"],
+  "verificationStatus": "verified_publisher",
+  "provenance": {
+    "publishedBy": "ethereum-foundation",
+    "submittedAt": "2026-02-23T00:00:00Z",
+    "verifiedAt": "2026-02-23T00:00:00Z"
+  }
+}

@@ -1,0 +1,56 @@
+openapi: 3.0.3
+info:
+  title: OpenRFP Hub API
+  version: 0.1.0
+paths:
+  /rfps:
+    get:
+      summary: List funding opportunities
+      parameters:
+        - in: query
+          name: funder
+          schema: { type: string }
+        - in: query
+          name: category
+          schema: { type: string }
+        - in: query
+          name: status
+          schema: { type: string }
+        - in: query
+          name: ecosystem
+          schema: { type: string }
+        - in: query
+          name: deadline_before
+          schema: { type: string, format: date-time }
+        - in: query
+          name: page
+          schema: { type: integer, minimum: 1 }
+        - in: query
+          name: page_size
+          schema: { type: integer, minimum: 1, maximum: 100 }
+      responses:
+        '200':
+          description: List of RFPs
+  /rfps/{id}:
+    get:
+      summary: Get a funding opportunity
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: string }
+      responses:
+        '200':
+          description: RFP detail
+  /submissions:
+    post:
+      summary: Submit an opportunity for review
+      responses:
+        '201':
+          description: Submission created
+  /snapshots/latest:
+    get:
+      summary: Get the latest dataset snapshot metadata
+      responses:
+        '200':
+          description: Snapshot metadata
