@@ -1,6 +1,6 @@
 openapi: 3.0.3
 info:
-  title: OpenRFP Hub API
+  title: FundLayer API
   version: 0.1.0
 paths:
   /rfps:

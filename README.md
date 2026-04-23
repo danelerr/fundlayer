@@ -9,11 +9,11 @@
 
 FundLayer is **infrastructure for funding discovery**, not another grants directory. It provides:
 
-- 📐 A **versioned standard RFP object** (JSON Schema + TypeScript types + validators)
-- 🔌 A **public, unauthenticated REST API** with search, filtering, and pagination
-- 📦 **Documented dataset exports** (JSON/CSV snapshots with manifests)
-- 🏛️ **Transparent governance** for community submissions, verified publishers, and data quality
-- 🖥️ A **minimal reference frontend** for discovery (always links back to the original source)
+- A **versioned standard RFP object** (JSON Schema + TypeScript types + validators)
+- A **public, unauthenticated REST API** with search, filtering, and pagination
+- **Documented dataset exports** (JSON/CSV snapshots with manifests)
+- **Transparent governance** for community submissions, verified publishers, and data quality
+- A **minimal reference frontend** for discovery (always links back to the original source)
 
 The hub **never replaces the source**. It always links users back to the original program to apply.
 
@@ -37,17 +37,6 @@ The hub **never replaces the source**. It always links users back to the origina
 └── CONTRIBUTING.md
 ```
 
-## Stack
-
-| Component | Technology |
-|-----------|-----------|
-| Monorepo | pnpm workspaces + Turborepo |
-| Backend/API | NestJS (TypeScript) |
-| Database | PostgreSQL + Prisma |
-| Validation | JSON Schema (2020-12) + Ajv |
-| Frontend | Next.js |
-| Infra | Docker + managed Postgres + object storage |
-
 ## Quick start
 
 ```bash
@@ -63,16 +52,16 @@ npx ajv validate -s packages/schema/rfp-object.schema.json -d packages/schema/ex
 
 See [openapi.yaml](openapi.yaml) for the full specification.
 
-| Method | Path | Description |
-|--------|------|-------------|
-| GET | /rfps | List opportunities (paginated, filterable) |
-| GET | /rfps/:id | Get single opportunity with provenance |
-| POST | /submissions | Submit an opportunity for review |
-| GET | /snapshots/latest | Latest dataset snapshot metadata |
+| Method | Path              | Description                                |
+| ------ | ----------------- | ------------------------------------------ |
+| GET    | /rfps             | List opportunities (paginated, filterable) |
+| GET    | /rfps/:id         | Get single opportunity with provenance     |
+| POST   | /submissions      | Submit an opportunity for review           |
+| GET    | /snapshots/latest | Latest dataset snapshot metadata           |
 
 ## Status
 
-🔨 **Proposal stage** — This repository was created for the [EF ESP RFP Hub](https://esp.ethereum.foundation/applicants/rfp/rfp_hub) submission. Active development begins upon grant approval.
+**Proposal stage** - This repository was created for the [EF ESP RFP Hub](https://esp.ethereum.foundation/applicants/rfp/rfp_hub) submission. Active development begins upon grant approval.
 
 ## License
 

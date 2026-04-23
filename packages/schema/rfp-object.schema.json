@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://openrfphub.org/schema/rfp-object.schema.json",
+  "$id": "https://fundlayer.org/schema/rfp-object.schema.json",
   "title": "RFPObject",
   "type": "object",
   "required": [

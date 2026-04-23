@@ -2,8 +2,9 @@
 
 ## Phase 1: Foundation (Weeks 1–3)
 - [x] Schema v0.1 (JSON Schema + examples + validators)
-- [x] Repository structure and CI setup
+- [x] Repository structure
 - [x] Architecture and governance documentation
+- [ ] CI setup
 - [ ] Prisma data model and migrations
 - [ ] Database schema with provenance support
 
